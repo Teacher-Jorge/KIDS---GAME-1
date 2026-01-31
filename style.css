@@ -1,0 +1,429 @@
+@import url('https://fonts.googleapis.com/css2?family=Bangers&display=swap');
+
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    justify-items: center;
+}
+
+.heading {
+    font-family: 'bangers', sans-serif;
+    font-size: 50px;
+    color: rgb(255, 136, 0);
+    text-shadow: 1px 1px 2px black;
+}
+
+#image {
+    position: absolute;
+    width: 300px;
+    left: 830px;
+    top: 300px;
+    border-radius: 40px;
+    box-shadow: 1px 1px 2px black;
+}
+
+.explosion {
+    width: 150px;
+}
+
+.word-container {
+    display: flex;
+    position: absolute;
+    top: 560px;
+    left: 835px;
+}
+
+.inputs {
+    width: 60px;
+    font-family: 'bangers', sans-serif;
+    font-size: 60px;
+    border-radius: 10px;
+    text-align: center;
+    color: rgb(255, 0, 157);
+    text-shadow: 1px 1px 2px black;
+    border: none;
+    box-shadow: 1px 1px 2px black;
+}
+
+.word-letters {
+    width: 60px;
+    font-family: 'bangers', sans-serif;
+    font-size: 60px;
+    border-radius: 10px;
+    text-align: center;
+    color: rgb(255, 81, 0);
+    text-shadow: 1px 1px 2px black;
+    border: none;
+    box-shadow: 1px 1px 2px black;
+    cursor: pointer;
+}
+
+
+.letters {
+    width: 60px;
+    font-family: 'bangers', sans-serif;
+    font-size: 60px;
+    border-radius: 10px;
+    text-align: center;
+    color: rgb(255, 0, 157);
+    text-shadow: 1px 1px 2px black;
+    border: none;
+    box-shadow: 1px 1px 2px black;
+    cursor: pointer;
+}
+
+.letters:hover {
+    background-color: chartreuse;
+}
+
+.letters:active {
+    box-shadow: none;
+}
+
+#a {
+    position: absolute;
+    top: 100px;
+    left: 100px;
+}
+
+#b {
+    position: absolute;
+    top: 200px;
+    left: 200px;
+}
+
+#bomb-b {
+    position: absolute;
+    top: 160px;
+    left: 160px;
+    z-index: -1;
+    visibility: hidden;
+}
+
+#c {
+    position: absolute;
+    top: 300px;
+    left: 300px;
+}
+
+#bomb-c {
+    position: absolute;
+    top: 260px;
+    left: 260px;
+    z-index: -1;
+    visibility: hidden;
+}
+
+#d {
+    position: absolute;
+    top: 400px;
+    left: 400px;
+}
+
+#bomb-d {
+    position: absolute;
+    top: 360px;
+    left: 360px;
+    z-index: -1;
+    visibility: hidden;
+}
+
+#e {
+    position: absolute;
+    top: 500px;
+    left: 500px;
+}
+
+#f {
+    position: absolute;
+    top: 600px;
+    left: 600px;
+}
+
+#bomb-f {
+    position: absolute;
+    top: 560px;
+    left: 560px;
+    z-index: -1;
+    visibility: hidden;
+}
+
+#g {
+    position: absolute;
+    top: 700px;
+    left: 700px;
+}
+
+#bomb-g {
+    position: absolute;
+    top: 660px;
+    left: 660px;
+    z-index: -1;
+    visibility: hidden;
+}
+
+#h {
+    position: absolute;
+    top: 800px;
+    left: 800px;
+}
+
+#bomb-h {
+    position: absolute;
+    top: 760px;
+    left: 760px;
+    z-index: -1;
+    visibility: hidden;
+}
+
+#i {
+    position: absolute;
+    top: 800px;
+    left: 900px;
+}
+
+#bomb-i {
+    position: absolute;
+    top: 760px;
+    left: 860px;
+    z-index: -1;
+    visibility: hidden;
+}
+
+#j {
+    position: absolute;
+    top: 800px;
+    left: 1000px;
+}
+
+#bomb-j {
+    position: absolute;
+    top: 760px;
+    left: 960px;
+    z-index: -1;
+    visibility: hidden;
+}
+
+#k {
+    position: absolute;
+    top: 800px;
+    left: 1100px;
+}
+
+#bomb-k {
+    position: absolute;
+    top: 760px;
+    left: 1060px;
+    z-index: -1;
+    visibility: hidden;
+}
+
+#l {
+    position: absolute;
+    top: 700px;
+    left: 1200px;
+}
+
+#m {
+    position: absolute;
+    top: 600px;
+    left: 1300px;
+}
+
+#bomb-m {
+    position: absolute;
+    top: 560px;
+    left: 1260px;
+    z-index: -1;
+    visibility: hidden;
+}
+
+#n {
+    position: absolute;
+    top: 500px;
+    left: 1400px;
+}
+
+#bomb-n {
+    position: absolute;
+    top: 460px;
+    left: 1360px;
+    z-index: -1;
+    visibility: hidden;
+}
+
+#o {
+    position: absolute;
+    top: 400px;
+    left: 1500px;
+}
+
+#bomb-o {
+    position: absolute;
+    top: 360px;
+    left: 1460px;
+    z-index: -1;
+    visibility: hidden;
+}
+
+#p1 {
+    position: absolute;
+    top: 300px;
+    left: 1600px;
+}
+
+#p2 {
+    position: absolute;
+    top: 100px;
+    left: 940px;
+}
+
+#q {
+    position: absolute;
+    top: 200px;
+    left: 1700px;
+}
+
+#bomb-q {
+    position: absolute;
+    top: 160px;
+    left: 1660px;
+    z-index: -1;
+    visibility: hidden;
+}
+
+#r {
+    position: absolute;
+    top: 100px;
+    left: 1800px;
+}
+
+#bomb-r {
+    position: absolute;
+    top: 60px;
+    left: 1760px;
+    z-index: -1;
+    visibility: hidden;
+}
+
+#s {
+    position: absolute;
+    top: 100px;
+    left: 400px;
+}
+
+#bomb-s {
+    position: absolute;
+    top: 60px;
+    left: 360px;
+    z-index: -1;
+    visibility: hidden;
+}
+
+#t {
+    position: absolute;
+    top: 200px;
+    left: 500px;
+}
+
+#bomb-t {
+    position: absolute;
+    top: 160px;
+    left: 460px;
+    z-index: -1;
+    visibility: hidden;
+}
+
+#u {
+    position: absolute;
+    top: 100px;
+    left: 600px;
+}
+
+#bomb-u {
+    position: absolute;
+    top: 60px;
+    left: 560px;
+    z-index: -1;
+    visibility: hidden;
+}
+
+#v {
+    position: absolute;
+    top: 200px;
+    left: 700px;
+}
+
+#bomb-v {
+    position: absolute;
+    top: 160px;
+    left: 660px;
+    z-index: -1;
+    visibility: hidden;
+}
+
+#w {
+    position: absolute;
+    top: 200px;
+    left: 1200px;
+}
+
+#bomb-w {
+    position: absolute;
+    top: 160px;
+    left: 1160px;
+    z-index: -1;
+    visibility: hidden;
+}
+
+#x {
+    position: absolute;
+    top: 100px;
+    left: 1300px;
+}
+
+#bomb-x {
+    position: absolute;
+    top: 60px;
+    left: 1260px;
+    z-index: -1;
+    visibility: hidden;
+}
+
+
+#y {
+    position: absolute;
+    top: 200px;
+    left: 1400px;
+}
+
+#bomb-y {
+    position: absolute;
+    top: 160px;
+    left: 1360px;
+    z-index: -1;
+    visibility: hidden;
+}
+
+#z {
+    position: absolute;
+    top: 100px;
+    left: 1500px;
+}
+
+#bomb-z {
+    position: absolute;
+    top: 60px;
+    left: 1460px;
+    z-index: -1;
+    visibility: hidden;
+}
+
+
+
+
